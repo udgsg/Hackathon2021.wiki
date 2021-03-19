@@ -10,10 +10,12 @@ The graduate student government [GSG](https://sites.udel.edu/gsg/) at [Universit
 
 **Motivation** : 
 1. Cash prizes sponsored by GSG
-> 1st position : $500
-> 2nd position : $300
-> 3rd position : $200
+> 1st position : $500, 
+> 2nd position : $300, 
+> 3rd position : $200, 
 
-2. 
+2. Networking opportunity between undergrads and Grads at UD
+
+3. Network with company representatives and explore student internship/ job opportunities (CompassR[CompassRed](https://www.compassred.com/), [AiWhoo](http://aiwhoo.com/)) 
 
 **Organizers**
