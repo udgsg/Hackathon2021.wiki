@@ -30,5 +30,14 @@ Kathleen Lyons (Social Committee)
 
 Anton Lebed (Social Committee)
 
+Priyanka Mondal (Co-Chair, Event Committee)
+
+Dixit Bhatta (Communication Committee)
+
+Lauren Mosesso (VP Internal Affairs, GSG Executive Board)
+
+Akshay Bhosale (VP of Student Affairs, GSG Executive Board)
+
+Samantha E. Bingaman (President, GSG Executive Board)
 
 
