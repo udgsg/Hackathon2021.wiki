@@ -16,6 +16,6 @@ The graduate student government [GSG](https://sites.udel.edu/gsg/) at [Universit
 
 2. Networking opportunity between undergrads and Grads at UD
 
-3. Network with company representatives and explore student internship/ job opportunities (CompassR[CompassRed](https://www.compassred.com/), [AiWhoo](http://aiwhoo.com/)) 
+3. Network with company representatives and explore student internship/ job opportunities ( [CompassRed](https://www.compassred.com/), [AiWhoo](http://aiwhoo.com/) ) 
 
 **Organizers**
