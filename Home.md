@@ -14,8 +14,17 @@ The graduate student government [GSG](https://sites.udel.edu/gsg/) at [Universit
 > 2nd position : $300, 
 > 3rd position : $200, 
 
-2. Networking opportunity between undergrads and Grads at UD
+2. Certificates for all participants
 
-3. Network with company representatives and explore student internship/ job opportunities ( [CompassRed](https://www.compassred.com/), [AiWhoo](http://aiwhoo.com/) ) 
+3. Networking opportunity between undergrads and Grads from diverse background at UD
+
+4. Network with company representatives and explore student internship/ job opportunities ( [CompassRed](https://www.compassred.com/), [AiWhoo](http://aiwhoo.com/) ) 
+
+5. Show your creativity in data driven solutions towards problems/misinformation in health, finance, media etc.  
 
 **Organizers**
+
+Social Committee,
+
+Graduate Student Government
+
