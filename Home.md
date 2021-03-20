@@ -47,7 +47,7 @@ Dixit Bhatta (Communication Committee)
 
 [Lauren Mosesso](https://sites.udel.edu/gsg/officers/) (VP Internal Affairs, GSG Executive Board)
 
-[Akshay Bhosale](https://sites.udel.edu/gsg/officers/) (VP of Student Affairs, GSG Executive Board)
+[Akshay Bhosale](http://akshayud.me/) (VP of Student Affairs, GSG Executive Board)
 
 [Samantha E. Bingaman ](https://sites.udel.edu/gsg/officers/)(President, GSG Executive Board)
 
