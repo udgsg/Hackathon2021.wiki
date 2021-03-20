@@ -1,4 +1,4 @@
-
+![](https://grad.udel.edu/wp-content/uploads/2020/02/GSG_forum_logo_imagestrip0.jpg)
 
 Welcome to the Hackathon2021 wiki!
 
