@@ -41,3 +41,8 @@ Akshay Bhosale (VP of Student Affairs, GSG Executive Board)
 Samantha E. Bingaman (President, GSG Executive Board)
 
 
+**Faculty Involvement**
+
+1. [federica b. bianco](http://fbb.space/)
+
+2. [Sunita Chandrasekaran](https://www.eecis.udel.edu/~schandra/)
