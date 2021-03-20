@@ -30,7 +30,10 @@ The social committee under graduate student government [GSG](https://sites.udel.
 
 6. Mentorship opportunity for graduate student. 
 
-**Organizers**
+7. Learn from hands-on workshop 
+
+
+**Organizers** : 
 
 Mary Kramer (Chair, Social Committee)
 
@@ -49,7 +52,7 @@ Akshay Bhosale (VP of Student Affairs, GSG Executive Board)
 Samantha E. Bingaman (President, GSG Executive Board)
 
 
-**Faculty Involvement**
+**Faculty Involvement** :
 
 1. [Federica b. bianco](http://fbb.space/)
 
