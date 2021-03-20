@@ -4,7 +4,7 @@
 
 Welcome to the Hackathon2021 wiki!
 
-The social committee under graduate student government [GSG](https://sites.udel.edu/gsg/) at [University of Delaware (UD)](https://www.udel.edu/) is organizing Hackathon from April 23rd-April 25th, 2021 with support from extraordinary Faculties. 
+The graduate student government [GSG](https://sites.udel.edu/gsg/) at [University of Delaware (UD)](https://www.udel.edu/) is organizing Hackathon from April 23rd-April 25th, 2021 with support from extraordinary Faculties. 
 
 **When** : April 23rd-April 25th, 2021
 
