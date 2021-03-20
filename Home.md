@@ -52,7 +52,7 @@ Dixit Bhatta (Communication Committee)
 [Samantha E. Bingaman ](https://sites.udel.edu/gsg/officers/)(President, GSG Executive Board)
 
 
-**Faculty Involvement** :
+**Faculties Involved** :
 
 1. [Federica b. bianco](http://fbb.space/)
 
