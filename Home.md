@@ -45,11 +45,11 @@ Anton Lebed (Social Committee)
 
 Dixit Bhatta (Communication Committee)
 
-Lauren Mosesso (VP Internal Affairs, GSG Executive Board)
+[Lauren Mosesso](https://sites.udel.edu/gsg/officers/) (VP Internal Affairs, GSG Executive Board)
 
-Akshay Bhosale (VP of Student Affairs, GSG Executive Board)
+[Akshay Bhosale](https://sites.udel.edu/gsg/officers/) (VP of Student Affairs, GSG Executive Board)
 
-Samantha E. Bingaman (President, GSG Executive Board)
+[Samantha E. Bingaman ](https://sites.udel.edu/gsg/officers/)(President, GSG Executive Board)
 
 
 **Faculty Involvement** :
