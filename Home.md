@@ -28,7 +28,7 @@ The social committee under graduate student government [GSG](https://sites.udel.
 
 **Organizers**
 
-Mary Kramer (Committee Chair, Social Committee)
+Mary Kramer (Chair, Social Committee)
 
 Kathleen Lyons (Social Committee)
 
