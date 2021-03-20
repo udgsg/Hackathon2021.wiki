@@ -43,6 +43,7 @@ Samantha E. Bingaman (President, GSG Executive Board)
 
 **Faculty Involvement**
 
-1. [federica b. bianco](http://fbb.space/)
+1. [Federica b. bianco](http://fbb.space/)
 
 2. [Sunita Chandrasekaran](https://www.eecis.udel.edu/~schandra/)
+
