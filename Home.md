@@ -1,4 +1,4 @@
-![image](https://drive.google.com/file/d/1Fx9Zdv9d2JCgmtp2DpYipIxydWG6NpfC/view?usp=sharing)
+
 
 Welcome to the Hackathon2021 wiki!
 
