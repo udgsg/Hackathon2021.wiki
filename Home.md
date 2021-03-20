@@ -41,7 +41,7 @@ Kathleen Lyons (Social Committee)
 
 Anton Lebed (Social Committee)
 
-Priyanka Mondal (Co-Chair, Event Committee)
+[Priyanka Mondal](https://sites.udel.edu/pmondal/) (Co-Chair, Event Committee)
 
 Dixit Bhatta (Communication Committee)
 
