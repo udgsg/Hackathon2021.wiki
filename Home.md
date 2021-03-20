@@ -8,6 +8,8 @@ The social committee under graduate student government [GSG](https://sites.udel.
 
 **Who is participating** : All graduate students and seniors at UD
 
+**Team formation** : Each team must have 1-4 members with atleast one grad student. 
+
 **Motivation** : 
 1. Cash prizes sponsored by GSG
 > 1st position : $500, 
@@ -21,6 +23,8 @@ The social committee under graduate student government [GSG](https://sites.udel.
 4. Network with company representatives and explore student internship/ job opportunities ( [CompassRed](https://www.compassred.com/), [AiWhoo](http://aiwhoo.com/) ) 
 
 5. Show your creativity in data driven solutions towards problems/misinformation in health, finance, media etc.  
+
+6. Mentorship opportunity for graduate student. 
 
 **Organizers**
 
