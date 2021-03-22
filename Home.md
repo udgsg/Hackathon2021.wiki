@@ -4,7 +4,7 @@
 
 Welcome to the Hackathon2021 wiki!
 
-The graduate student government [GSG](https://sites.udel.edu/gsg/) at [University of Delaware (UD)](https://www.udel.edu/) is organizing Hackathon from April 23rd-April 25th, 2021 with support from extraordinary Faculties. 
+The graduate student government [GSG](https://sites.udel.edu/gsg/) at [University of Delaware (UD)](https://www.udel.edu/) is organizing a Hackathon from April 23rd-April 25th, 2021 with support from extraordinary faculty members. 
 
 **When** : April 23rd-April 25th, 2021
 
@@ -12,13 +12,13 @@ The graduate student government [GSG](https://sites.udel.edu/gsg/) at [Universit
 
 **Who is participating** : All graduate students and seniors at UD
 
-**Team formation** : Each team must have 1-4 members with atleast one grad student. 
+**Team formation** : Each team must have 1-4 members with at least one grad student. 
 
 **Motivation** : 
 1. Cash prizes sponsored by GSG
-> 1st position : $500, 
-> 2nd position : $300, 
-> 3rd position : $200, 
+> 1st place : $500, 
+> 2nd place : $300, 
+> 3rd place : $200, 
 
 2. Certificates for all participants
 
@@ -52,9 +52,9 @@ Dixit Bhatta (Communication Committee)
 [Samantha E. Bingaman ](https://sites.udel.edu/gsg/officers/)(President, GSG Executive Board)
 
 
-**Faculties Involved** :
+**Faculty Involved** :
 
-1. [Federica b. bianco](http://fbb.space/)
+1. [Federica B. Bianco](http://fbb.space/)
 
 2. [Sunita Chandrasekaran](https://www.eecis.udel.edu/~schandra/)
 
